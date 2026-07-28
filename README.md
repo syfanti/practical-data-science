@@ -32,14 +32,13 @@ An end-to-end ML project predicting how often people choose a risky gamble, usin
 
 ## Data
 
-Datasets are not included in this repository (see `.gitignore`). To run the notebooks:
+Each project folder includes the datasets needed to run its notebook end-to-end:
 
-- **01:** `GPT2-large-dimensions.csv` — provided with the course materials.
-- **02:** Cleaned indicator data (`AnalysisFinal/cleanData`) from the [supplementary materials of the Nature paper](https://www.nature.com/articles/s41586-025-09385-1).
-- **03:** The public [choices13k dataset](https://github.com/jcpeterson/choices13k) (`c13k_selections.csv`, `c13k_problems.json`).
+- **01:** `GPT2-large-dimensions.csv` — age/gender mappings of GPT-2 Large's representations for 3,495 social categories, provided with the course materials.
+- **02:** Cleaned indicator data (`Soc/` and related folders) from the [supplementary materials](https://www.nature.com/articles/s41586-025-09385-1) of Fanning & Raworth (2025), *Nature*.
+- **03:** The public [choices13k dataset](https://github.com/jcpeterson/choices13k) (`c13k_selections.csv`, `c13k_problems.json`) — ~13,000 gamble problems with human choice rates.
 
-Place the files in each project's folder (or a local `data/` directory and adjust the paths at the top of each notebook).
-
+Clone the repo and every notebook runs as-is with `Run All` — no extra downloads needed.
 ## Setup
 
 ```bash
